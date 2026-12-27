@@ -1,0 +1,15 @@
+@font-face{font-family:Onest;src:url(fonts/onest-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF}
+@font-face{font-family:Onest;src:url(fonts/onest-latin-wght-normal.woff2) format("woff2");font-weight:100 900;unicode-range:U+0000-00FF,U+02BB-02BC,U+2000-206F}
+:root{color-scheme:light dark}
+body{margin:0;background:#eaf0ff;color:#10194a;font:17px/1.6 Onest,"Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 72px}
+header{display:flex;align-items:center;gap:14px}
+h1{font-size:36px;line-height:1.15;margin:0 0 6px;text-wrap:balance}header h1{margin:0}
+h2{font-size:21px;margin:34px 0 6px}
+p,ul{margin:0 0 12px}ul{padding-left:22px}
+.lead{font-size:20px;margin:14px 0 26px}
+.shot{display:block;width:100%;height:auto;border-radius:16px;border:1px solid #c3d0f5}
+a{color:#1f5cf0}nav{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:28px}
+hr{border:0;border-top:1px solid #c3d0f5;margin:44px 0}
+.n{white-space:nowrap}
+@media(prefers-color-scheme:dark){body{background:#0b1238;color:#e6ecff}a{color:#8fb4ff}hr,.shot{border-color:#2a3a7c}}
