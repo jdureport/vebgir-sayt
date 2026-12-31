@@ -1,39 +1,30 @@
 {
  "uz": {
-  "short": "Yangi özbek alifbosi uçun klaviatura hamda Word, Excel, TXT va CSV matnini ögirgiç.",
-  "desc": "Word va Excel tugmalari uçun kompyuterda Microsoft Word yoki Excel örnatilgan bölişi kerak. Klaviatura va fayl ögiriş ularsiz ham işlaydi.\n\nHarfgir 2026-yilgi yangi özbek alifbosida yozişga va eski matnlarni unga ögirişga yordam beradi.\n\nKlaviatura:\n• ö, ğ, ş, ç va tutuq belgisi (ʼ) bitta tugmada.\n• Ikki xil joylaşuv: yangi harflar Enter yonida yoki ş va ç harflari W va C örnida.\n• Eski belgilar öng Alt bilan yoziladi.\n• Faqat özbekça (lotin) til tanlanganda işlaydi, boşqa tillarga tegmaydi.\n\nWord va Excel:\n• Lentada «Harfgir» varağı çiqadi.\n• Butun hujjat yoki faqat belgilangan joy ögiriladi, şrift va ranglar saqlanadi.\n• Matnni eski lotinga yoki kirillga ham qaytarsa böladi.\n• Özgaradigan joylarni avval körib, keyin ögirasiz. Amalni bekor qilsa böladi.\n\nFayllar:\n• DOCX, XLSX, TXT va CSV fayllarni birdaniga ögiradi.\n• Kirill va eski lotinni özi taniydi, inglizça söz va havolalarga tegmaydi.\n• Asl fayl özgarmaydi yoki nusxasi saqlanadi.\n\nKlaviatura hamda Word va Excel qöşimçasi avvaldan öçiq turadi, ularni dastur oynasida özingiz yoqasiz. Harfgir'ni öçirişdan oldin ularni şu yerda öçirib qöying.\n\nMatnlaringiz kompyuteringizdan çiqmaydi: serveri, reklamasi va kuzatuv hisoblagiçi yöq. Administrator nomidan oçilgan oynalarda klaviatura işlamaydi. Kam uçraydigan ruscha sözlar kirillga ögirilganda «ь» yoki «ц» tuşib qolişi mumkin. Harfgir mustaqil loyiha, Microsoft bilan boğliq emas.",
+  "short": "Yangi özbek alifbosi uçun klaviatura hamda Word, Excel, TXT va CSV fayllarini ögirgiç.",
+  "desc": "Harfgir 2026-yilgi yangi özbek alifbosida yozişga va eski matnlarni unga ögirişga yordam beradi.\n\nKlaviatura:\n• ö, ğ, ş, ç va tutuq belgisi (ʼ) bitta tugmada.\n• Ikki xil joylaşuv: yangi harflar Enter yonida yoki ş va ç harflari W va C örnida.\n• Eski belgilar öng Alt bilan yoziladi.\n• Faqat özbekça (lotin) til tanlanganda işlaydi, boşqa tillarga tegmaydi. Bu til Windows sozlamalarida bir marta qöşiladi, Harfgir uni özi oçib beradi.\n\nFayllar:\n• DOCX, XLSX, TXT va CSV fayllarni birdaniga ögiradi.\n• Kirill va eski lotinni özi taniydi, inglizça söz va havolalarga tegmaydi.\n• Asl fayl özgarmaydi yoki nusxasi saqlanadi.\n\nKlaviatura avvaldan öçiq turadi, uni dastur oynasida özingiz yoqasiz.\n\nMatnlaringiz kompyuteringizdan çiqmaydi: serveri, reklamasi va kuzatuv hisoblagiçi yöq. Administrator nomidan oçilgan oynalarda klaviatura işlamaydi. Harfgir mustaqil loyiha, Microsoft bilan boğliq emas.",
   "feat": [
    "Yangi alifbo klaviaturasi, ikki xil joylaşuv",
-   "Word lentasida ögiriş tugmalari",
-   "Excel lentasida ögiriş tugmalari",
+   "Ögirişdan oldin natijani köriş",
    "DOCX, XLSX, TXT va CSV fayllarni birdaniga ögiriş",
    "Kirill va eski lotindan yangi alifboga",
-   "Yangi alifbodan eski lotin va kirillga",
+   "Asl fayl nusxasi saqlanadi",
    "Şrift va ranglar saqlanadi",
    "Internetsiz işlaydi"
   ]
  },
  "en": {
-  "short": "A keyboard for the new Uzbek alphabet, plus a converter for Word, Excel, TXT and CSV text.",
-  "desc": "The Word and Excel buttons require Microsoft Word or Excel to be installed. The keyboard and the file converter work without them.\n\nHarfgir helps you type in the new Uzbek Latin alphabet of 2026 and convert older texts to it.\n\nKeyboard:\n• ö, ğ, ş, ç and the apostrophe letter (ʼ) on single keys.\n• Two layouts: the new letters next to Enter, or ş and ç in place of W and C.\n• The original characters are typed with the right Alt key.\n• Works only while the Uzbek (Latin) language is selected and leaves other languages alone.\n\nWord and Excel:\n• Adds a «Harfgir» tab to the ribbon.\n• Converts the whole document or just the selection, keeping fonts and colours.\n• Can also convert text back to the old Latin alphabet or to Cyrillic.\n• Preview what will change before converting, and undo it.\n\nFiles:\n• Converts many DOCX, XLSX, TXT and CSV files at once.\n• Recognises Cyrillic and old Latin, and leaves English words and links alone.\n• The original file stays unchanged, or a copy of it is kept.\n\nThe keyboard and the Word and Excel add-in are off until you turn them on in the app window. Before uninstalling Harfgir, turn them off there.\n\nYour texts never leave your computer: there are no servers, ads or tracking. The keyboard does not work in windows opened as administrator. Rare Russian loanwords may lose «ь» or «ц» when converted to Cyrillic. The interface is available in Uzbek only. Harfgir is an independent project, not affiliated with Microsoft.",
+  "short": "A keyboard for the new Uzbek alphabet, plus a converter for Word, Excel, TXT and CSV files.",
+  "desc": "Harfgir helps you type in the new Uzbek Latin alphabet of 2026 and convert older texts to it.\n\nKeyboard:\n• ö, ğ, ş, ç and the apostrophe letter (ʼ) on single keys.\n• Two layouts: the new letters next to Enter, or ş and ç in place of W and C.\n• The original characters are typed with the right Alt key.\n• Works only while the Uzbek (Latin) language is selected and leaves other languages alone. You add this language once in Windows Settings, which Harfgir opens for you.\n\nFiles:\n• Converts many DOCX, XLSX, TXT and CSV files at once.\n• Recognises Cyrillic and old Latin, and leaves English words and links alone.\n• The original file stays unchanged, or a copy of it is kept.\n\nThe keyboard is off until you turn it on in the app window.\n\nYour texts never leave your computer: there are no servers, ads or tracking. The keyboard does not work in windows opened as administrator. The interface is available in Uzbek only. Harfgir is an independent project, not affiliated with Microsoft.",
   "feat": [
    "Keyboard for the new Uzbek alphabet, two layouts",
-   "Convert buttons in the Word ribbon",
-   "Convert buttons in the Excel ribbon",
+   "Preview the result before converting",
    "Batch conversion of DOCX, XLSX, TXT and CSV",
    "From Cyrillic and old Latin to the new alphabet",
-   "From the new alphabet to old Latin and Cyrillic",
+   "Keeps a copy of the original file",
    "Keeps fonts and colours",
    "Works offline"
   ]
  },
- "keys": [
-  "yangi alifbo",
-  "özbek klaviatura",
-  "uzbek keyboard",
-  "lotin kirill",
-  "krill lotin",
-  "konvertor",
-  "harfgir"
- ]
+ "notes": "The interface is in Uzbek. No account or internet connection is needed. Everything is off at first start.\n1) Keyboard: on the first tab \"Klaviatura\" choose \"Enter yonida\". Harfgir starts a windowless instance of Harfgir.exe, registered as a startup task. If the Uzbek (Latin) language is not in Windows yet, the window shows a \"Til sozlamalarini oçiş\" button that opens Windows language settings: add Uzbek (Latin) there. Press Win+Space, choose Uzbek (Latin), and type [ ] ; ' ` in any text field to get ö ğ ş ç ʼ. Choose \"Öçirilgan\" (Off) to stop it. The app uses a low-level keyboard hook solely to replace these keys while that language is active; it does not record, store or send key presses.\n2) Files: on the tab \"Fayllar\" choose \"Fayl qöşiş\" (Add files), pick a DOCX, XLSX, TXT or CSV file with Uzbek text, then \"Hammasini ögiriş\" (Convert all).\nVersion 0.2.1 no longer requests unvirtualizedResources; the Word and Excel add-in that needed it was removed. The app contains no drivers and no services. It needs the Microsoft Edge WebView2 Runtime, which is included in Windows 11.",
+ "full": "Harfgir is a desktop (.NET Framework, WinForms) app that shows its interface in Microsoft Edge WebView2 and is packaged as MSIX. It needs runFullTrust to run its desktop executable, to convert the documents the user picks, and to use a low-level keyboard hook that types the new Uzbek letters."
 }
